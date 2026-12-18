@@ -181,7 +181,7 @@ export const Viz02AreaToLineHeatmap: React.FC = () => {
         <div>
           <div className="h-[295px] w-full">
             <ResponsiveContainer width="100%" height="100%">
-              <AreaChart data={whoStackedMonthly} margin={{ top: 24, right: 20, left: 4, bottom: 8 }}>
+              <AreaChart data={whoStackedMonthly} margin={{ top: 28, right: 20, left: 4, bottom: 8 }}>
                 {/* Horizontal thin gray gridlines ONLY (exact Fig. 3 style) */}
                 <CartesianGrid vertical={false} stroke="#B8C2CC" strokeWidth={0.9} />
                 <XAxis
@@ -283,7 +283,7 @@ export const Viz02AreaToLineHeatmap: React.FC = () => {
                       return (
                         <text
                           x={Number(props.x)}
-                          y={Number(props.y) - 8}
+                          y={Number(props.y) - 13}
                           textAnchor="middle"
                           fontSize={11}
                           fontWeight={700}
