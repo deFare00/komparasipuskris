@@ -1,0 +1,1649 @@
+{
+  "meta": {
+    "source_url": "https://pusatkrisis.kemkes.go.id/dashboard/ringkasan",
+    "generated_at_wib": "2026-12-18 09:28 WIB",
+    "events_dari": "2026-01-01",
+    "events_sampai": "2026-12-18",
+    "total_events": 3903
+  },
+  "nasional": {
+    "tahun": 2026,
+    "fetched_at_wib": "2026-12-18 09:27 WIB",
+    "kejadian_tahun": {
+      "terpantau": 3903,
+      "berdampak_krisis": 95,
+      "korban_total": 321490,
+      "meninggal": 496,
+      "hilang": 152,
+      "luka_berat": 679,
+      "luka_ringan": 32602,
+      "pengungsi": 287561,
+      "terdampak": 7788400,
+      "faskes_rusak": 37,
+      "alam": 1796,
+      "non_alam": 2093,
+      "sosial": 14
+    },
+    "krisis_tahun": {
+      "kejadian": 95,
+      "korban_total": 236914,
+      "meninggal": 291,
+      "hilang": 2,
+      "luka_berat": 345,
+      "luka_ringan": 20236,
+      "pengungsi": 216040,
+      "terdampak": 3153959,
+      "alam": 71,
+      "non_alam": 23,
+      "sosial": 1
+    },
+    "tren_5_tahun_terpantau": [
+      {
+        "tahun": 2022,
+        "jumlah": 2739
+      },
+      {
+        "tahun": 2023,
+        "jumlah": 2835
+      },
+      {
+        "tahun": 2024,
+        "jumlah": 3001
+      },
+      {
+        "tahun": 2025,
+        "jumlah": 3560
+      },
+      {
+        "tahun": 2026,
+        "jumlah": 3903
+      }
+    ],
+    "tren_5_tahun_krisis": [
+      {
+        "tahun": 2022,
+        "jumlah": 418
+      },
+      {
+        "tahun": 2023,
+        "jumlah": 379
+      },
+      {
+        "tahun": 2024,
+        "jumlah": 234
+      },
+      {
+        "tahun": 2025,
+        "jumlah": 166
+      },
+      {
+        "tahun": 2026,
+        "jumlah": 95
+      }
+    ],
+    "tren_5_tahun_korban_total": [
+      {
+        "tahun": 2022,
+        "jumlah": 431916,
+        "krisis": 430314
+      },
+      {
+        "tahun": 2023,
+        "jumlah": 131726,
+        "krisis": 130118
+      },
+      {
+        "tahun": 2024,
+        "jumlah": 502853,
+        "krisis": 445451
+      },
+      {
+        "tahun": 2025,
+        "jumlah": 1466941,
+        "krisis": 1348467
+      },
+      {
+        "tahun": 2026,
+        "jumlah": 321490,
+        "krisis": 236914
+      }
+    ],
+    "tren_5_tahun_meninggal": [
+      {
+        "tahun": 2022,
+        "jumlah": 934
+      },
+      {
+        "tahun": 2023,
+        "jumlah": 195
+      },
+      {
+        "tahun": 2024,
+        "jumlah": 392
+      },
+      {
+        "tahun": 2025,
+        "jumlah": 1619
+      },
+      {
+        "tahun": 2026,
+        "jumlah": 496
+      }
+    ],
+    "tren_5_tahun_meninggal_krisis": [
+      {
+        "tahun": 2022,
+        "jumlah": 886
+      },
+      {
+        "tahun": 2023,
+        "jumlah": 172
+      },
+      {
+        "tahun": 2024,
+        "jumlah": 291
+      },
+      {
+        "tahun": 2025,
+        "jumlah": 1456
+      },
+      {
+        "tahun": 2026,
+        "jumlah": 291
+      }
+    ],
+    "tren_5_tahun_hilang": [
+      {
+        "tahun": 2022,
+        "jumlah": 212,
+        "krisis": 89
+      },
+      {
+        "tahun": 2023,
+        "jumlah": 46,
+        "krisis": 14
+      },
+      {
+        "tahun": 2024,
+        "jumlah": 51,
+        "krisis": 3
+      },
+      {
+        "tahun": 2025,
+        "jumlah": 251,
+        "krisis": 178
+      },
+      {
+        "tahun": 2026,
+        "jumlah": 152,
+        "krisis": 2
+      }
+    ],
+    "tren_5_tahun_luka_berat": [
+      {
+        "tahun": 2022,
+        "jumlah": 1714,
+        "krisis": 1649
+      },
+      {
+        "tahun": 2023,
+        "jumlah": 598,
+        "krisis": 477
+      },
+      {
+        "tahun": 2024,
+        "jumlah": 2218,
+        "krisis": 1272
+      },
+      {
+        "tahun": 2025,
+        "jumlah": 1964,
+        "krisis": 1069
+      },
+      {
+        "tahun": 2026,
+        "jumlah": 679,
+        "krisis": 345
+      }
+    ],
+    "tren_5_tahun_luka_ringan": [
+      {
+        "tahun": 2022,
+        "jumlah": 34180,
+        "krisis": 33997
+      },
+      {
+        "tahun": 2023,
+        "jumlah": 17412,
+        "krisis": 17214
+      },
+      {
+        "tahun": 2024,
+        "jumlah": 108386,
+        "krisis": 97677
+      },
+      {
+        "tahun": 2025,
+        "jumlah": 120204,
+        "krisis": 101540
+      },
+      {
+        "tahun": 2026,
+        "jumlah": 32602,
+        "krisis": 20236
+      }
+    ],
+    "tren_5_tahun_pengungsi": [
+      {
+        "tahun": 2022,
+        "jumlah": 394876,
+        "krisis": 393693
+      },
+      {
+        "tahun": 2023,
+        "jumlah": 113475,
+        "krisis": 112241
+      },
+      {
+        "tahun": 2024,
+        "jumlah": 391806,
+        "krisis": 346208
+      },
+      {
+        "tahun": 2025,
+        "jumlah": 1342903,
+        "krisis": 1244224
+      },
+      {
+        "tahun": 2026,
+        "jumlah": 287561,
+        "krisis": 216040
+      }
+    ],
+    "tren_5_tahun_terdampak": [
+      {
+        "tahun": 2022,
+        "jumlah": 5057859,
+        "krisis": 2838351
+      },
+      {
+        "tahun": 2023,
+        "jumlah": 3287196,
+        "krisis": 1312310
+      },
+      {
+        "tahun": 2024,
+        "jumlah": 6052017,
+        "krisis": 3247877
+      },
+      {
+        "tahun": 2025,
+        "jumlah": 11075259,
+        "krisis": 6236279
+      },
+      {
+        "tahun": 2026,
+        "jumlah": 7788400,
+        "krisis": 3153959
+      }
+    ],
+    "tren_status": "langsung",
+    "banding_tahun_lalu": {
+      "tahun": 2025,
+      "dari": "2025-01-01",
+      "sampai": "2025-12-18",
+      "sampai_tahun_ini": "2026-12-18",
+      "semua": {
+        "terpantau": 3486,
+        "berdampak_krisis": 166,
+        "korban_total": 1466071,
+        "meninggal": 1619,
+        "hilang": 234,
+        "luka_berat": 1964,
+        "luka_ringan": 120134,
+        "pengungsi": 1342120,
+        "terdampak": 10867486,
+        "faskes_rusak": 49,
+        "alam": 2488,
+        "non_alam": 976,
+        "sosial": 22
+      },
+      "krisis": {
+        "terpantau": 166,
+        "berdampak_krisis": 166,
+        "korban_total": 1348467,
+        "meninggal": 1456,
+        "hilang": 178,
+        "luka_berat": 1069,
+        "luka_ringan": 101540,
+        "pengungsi": 1244224,
+        "terdampak": 6236279,
+        "faskes_rusak": 14,
+        "alam": 161,
+        "non_alam": 5,
+        "sosial": 0
+      }
+    }
+  },
+  "psc_summary": {
+    "total_ambulan_terdaftar": 1767,
+    "total_rs_terdaftar": 3389,
+    "total_psc": 450,
+    "psc_aktif": 392,
+    "total_ambulan": 1637,
+    "ambulans_aktif": 1170,
+    "ambulans_baik": 1084,
+    "ambulans_rusak_ringan": 84,
+    "ambulans_rusak_berat": 11,
+    "ambulans_kondisi_kosong": 458,
+    "ambulans_gps": 72,
+    "total_personil": 6520,
+    "total_rs": 2946,
+    "anggaran_tahun_ini": 3819928030.38,
+    "tahun_anggaran": 2026,
+    "total_panggilan": 132944,
+    "panggilan_selesai": 127300,
+    "total_panggilan_tahun_lalu": 59345,
+    "tahun_panggilan": 2026,
+    "total_emergency": 56805,
+    "total_non_emergency": 31742,
+    "emergency_share": 42.72868217054263,
+    "emergency_perkiraan": true
+  },
+  "ncc": {
+    "period": {
+      "start": "2026-10-01",
+      "end": "2026-11-17",
+      "label": "1 Oktober 2026 – 17 November 2026"
+    },
+    "totals": {
+      "cof": 208208,
+      "acd": 192114,
+      "abd": 16094,
+      "scr": 92.27022977022978,
+      "hari_tersedia": 43,
+      "pct_sl": 92.27,
+      "aht": 22,
+      "asa": 6
+    }
+  },
+  "bulanan_2026": [
+    {
+      "bulan": "2026-01",
+      "kejadian": 316,
+      "krisis": 18,
+      "meninggal": 131,
+      "hilang": 2,
+      "luka_berat": 59,
+      "luka_ringan": 18377,
+      "pengungsi": 48371,
+      "terdampak": 1093559
+    },
+    {
+      "bulan": "2026-02",
+      "kejadian": 247,
+      "krisis": 7,
+      "meninggal": 3,
+      "hilang": 5,
+      "luka_berat": 31,
+      "luka_ringan": 2839,
+      "pengungsi": 6955,
+      "terdampak": 375421
+    },
+    {
+      "bulan": "2026-03",
+      "kejadian": 269,
+      "krisis": 1,
+      "meninggal": 15,
+      "hilang": 13,
+      "luka_berat": 7,
+      "luka_ringan": 281,
+      "pengungsi": 6653,
+      "terdampak": 318727
+    },
+    {
+      "bulan": "2026-04",
+      "kejadian": 222,
+      "krisis": 5,
+      "meninggal": 7,
+      "hilang": 1,
+      "luka_berat": 0,
+      "luka_ringan": 396,
+      "pengungsi": 6744,
+      "terdampak": 140439
+    },
+    {
+      "bulan": "2026-05",
+      "kejadian": 225,
+      "krisis": 9,
+      "meninggal": 40,
+      "hilang": 0,
+      "luka_berat": 12,
+      "luka_ringan": 2844,
+      "pengungsi": 5687,
+      "terdampak": 253449
+    },
+    {
+      "bulan": "2026-06",
+      "kejadian": 198,
+      "krisis": 7,
+      "meninggal": 3,
+      "hilang": 0,
+      "luka_berat": 23,
+      "luka_ringan": 2009,
+      "pengungsi": 15564,
+      "terdampak": 679209
+    },
+    {
+      "bulan": "2026-07",
+      "kejadian": 447,
+      "krisis": 7,
+      "meninggal": 6,
+      "hilang": 17,
+      "luka_berat": 43,
+      "luka_ringan": 90,
+      "pengungsi": 1496,
+      "terdampak": 719460
+    },
+    {
+      "bulan": "2026-08",
+      "kejadian": 578,
+      "krisis": 10,
+      "meninggal": 152,
+      "hilang": 41,
+      "luka_berat": 256,
+      "luka_ringan": 1943,
+      "pengungsi": 166787,
+      "terdampak": 2680188
+    },
+    {
+      "bulan": "2026-09",
+      "kejadian": 441,
+      "krisis": 10,
+      "meninggal": 84,
+      "hilang": 53,
+      "luka_berat": 234,
+      "luka_ringan": 1036,
+      "pengungsi": 1773,
+      "terdampak": 908438
+    },
+    {
+      "bulan": "2026-10",
+      "kejadian": 424,
+      "krisis": 10,
+      "meninggal": 6,
+      "hilang": 0,
+      "luka_berat": 4,
+      "luka_ringan": 1240,
+      "pengungsi": 15473,
+      "terdampak": 185992
+    },
+    {
+      "bulan": "2026-11",
+      "kejadian": 381,
+      "krisis": 9,
+      "meninggal": 32,
+      "hilang": 18,
+      "luka_berat": 9,
+      "luka_ringan": 1470,
+      "pengungsi": 10245,
+      "terdampak": 306900
+    },
+    {
+      "bulan": "2026-12",
+      "kejadian": 155,
+      "krisis": 2,
+      "meninggal": 17,
+      "hilang": 2,
+      "luka_berat": 1,
+      "luka_ringan": 77,
+      "pengungsi": 1813,
+      "terdampak": 126618
+    }
+  ],
+  "bulanan_per_jenis_top6": [
+    {
+      "bulan": "2026-01",
+      "label": "Jan 2026",
+      "shortLabel": "Jan",
+      "partial": false,
+      "karhutla": 29,
+      "banjir": 130,
+      "putingBeliung": 74,
+      "kebakaran": 13,
+      "gempaBumi": 21,
+      "tanahLongsor": 15,
+      "lainnya": 34,
+      "total": 316
+    },
+    {
+      "bulan": "2026-02",
+      "label": "Feb 2026",
+      "shortLabel": "Feb",
+      "partial": false,
+      "karhutla": 31,
+      "banjir": 83,
+      "putingBeliung": 60,
+      "kebakaran": 14,
+      "gempaBumi": 25,
+      "tanahLongsor": 15,
+      "lainnya": 19,
+      "total": 247
+    },
+    {
+      "bulan": "2026-03",
+      "label": "Mar 2026",
+      "shortLabel": "Mar",
+      "partial": false,
+      "karhutla": 42,
+      "banjir": 68,
+      "putingBeliung": 94,
+      "kebakaran": 27,
+      "gempaBumi": 11,
+      "tanahLongsor": 10,
+      "lainnya": 17,
+      "total": 269
+    },
+    {
+      "bulan": "2026-04",
+      "label": "Apr 2026",
+      "shortLabel": "Apr",
+      "partial": false,
+      "karhutla": 17,
+      "banjir": 71,
+      "putingBeliung": 66,
+      "kebakaran": 11,
+      "gempaBumi": 23,
+      "tanahLongsor": 10,
+      "lainnya": 24,
+      "total": 222
+    },
+    {
+      "bulan": "2026-05",
+      "label": "Mei 2026",
+      "shortLabel": "Mei",
+      "partial": false,
+      "karhutla": 22,
+      "banjir": 93,
+      "putingBeliung": 21,
+      "kebakaran": 21,
+      "gempaBumi": 13,
+      "tanahLongsor": 14,
+      "lainnya": 41,
+      "total": 225
+    },
+    {
+      "bulan": "2026-06",
+      "label": "Jun 2026",
+      "shortLabel": "Jun",
+      "partial": false,
+      "karhutla": 59,
+      "banjir": 21,
+      "putingBeliung": 13,
+      "kebakaran": 37,
+      "gempaBumi": 22,
+      "tanahLongsor": 8,
+      "lainnya": 38,
+      "total": 198
+    },
+    {
+      "bulan": "2026-07",
+      "label": "Jul 2026",
+      "shortLabel": "Jul",
+      "partial": false,
+      "karhutla": 297,
+      "banjir": 12,
+      "putingBeliung": 9,
+      "kebakaran": 44,
+      "gempaBumi": 11,
+      "tanahLongsor": 8,
+      "lainnya": 66,
+      "total": 447
+    },
+    {
+      "bulan": "2026-08",
+      "label": "Agu 2026",
+      "shortLabel": "Agu",
+      "partial": false,
+      "karhutla": 451,
+      "banjir": 6,
+      "putingBeliung": 12,
+      "kebakaran": 43,
+      "gempaBumi": 15,
+      "tanahLongsor": 1,
+      "lainnya": 50,
+      "total": 578
+    },
+    {
+      "bulan": "2026-09",
+      "label": "Sep 2026",
+      "shortLabel": "Sep",
+      "partial": false,
+      "karhutla": 355,
+      "banjir": 14,
+      "putingBeliung": 11,
+      "kebakaran": 12,
+      "gempaBumi": 7,
+      "tanahLongsor": 1,
+      "lainnya": 41,
+      "total": 441
+    },
+    {
+      "bulan": "2026-10",
+      "label": "Okt 2026",
+      "shortLabel": "Okt",
+      "partial": false,
+      "karhutla": 299,
+      "banjir": 29,
+      "putingBeliung": 20,
+      "kebakaran": 23,
+      "gempaBumi": 16,
+      "tanahLongsor": 4,
+      "lainnya": 33,
+      "total": 424
+    },
+    {
+      "bulan": "2026-11",
+      "label": "Nov 2026",
+      "shortLabel": "Nov",
+      "partial": false,
+      "karhutla": 86,
+      "banjir": 110,
+      "putingBeliung": 95,
+      "kebakaran": 13,
+      "gempaBumi": 17,
+      "tanahLongsor": 28,
+      "lainnya": 32,
+      "total": 381
+    },
+    {
+      "bulan": "2026-12",
+      "label": "Des 2026",
+      "shortLabel": "Des",
+      "partial": true,
+      "karhutla": 5,
+      "banjir": 63,
+      "putingBeliung": 39,
+      "kebakaran": 6,
+      "gempaBumi": 11,
+      "tanahLongsor": 9,
+      "lainnya": 22,
+      "total": 155
+    }
+  ],
+  "heatmap_top8": [
+    {
+      "jenis": "Kebakaran Hutan dan Lahan",
+      "shortName": "Karhutla",
+      "total": 1693,
+      "months": [
+        29,
+        31,
+        42,
+        17,
+        22,
+        59,
+        297,
+        451,
+        355,
+        299,
+        86,
+        5
+      ]
+    },
+    {
+      "jenis": "Banjir",
+      "shortName": "Banjir",
+      "total": 700,
+      "months": [
+        130,
+        83,
+        68,
+        71,
+        93,
+        21,
+        12,
+        6,
+        14,
+        29,
+        110,
+        63
+      ]
+    },
+    {
+      "jenis": "Angin Puting Beliung",
+      "shortName": "Angin Puting Beliung",
+      "total": 514,
+      "months": [
+        74,
+        60,
+        94,
+        66,
+        21,
+        13,
+        9,
+        12,
+        11,
+        20,
+        95,
+        39
+      ]
+    },
+    {
+      "jenis": "Kebakaran",
+      "shortName": "Kebakaran",
+      "total": 264,
+      "months": [
+        13,
+        14,
+        27,
+        11,
+        21,
+        37,
+        44,
+        43,
+        12,
+        23,
+        13,
+        6
+      ]
+    },
+    {
+      "jenis": "Gempa Bumi",
+      "shortName": "Gempa Bumi",
+      "total": 192,
+      "months": [
+        21,
+        25,
+        11,
+        23,
+        13,
+        22,
+        11,
+        15,
+        7,
+        16,
+        17,
+        11
+      ]
+    },
+    {
+      "jenis": "Tanah Longsor",
+      "shortName": "Tanah Longsor",
+      "total": 123,
+      "months": [
+        15,
+        15,
+        10,
+        10,
+        14,
+        8,
+        8,
+        1,
+        1,
+        4,
+        28,
+        9
+      ]
+    },
+    {
+      "jenis": "Kekeringan",
+      "shortName": "Kekeringan",
+      "total": 116,
+      "months": [
+        0,
+        2,
+        1,
+        1,
+        3,
+        19,
+        41,
+        16,
+        19,
+        10,
+        2,
+        2
+      ]
+    },
+    {
+      "jenis": "Keracunan",
+      "shortName": "Keracunan",
+      "total": 83,
+      "months": [
+        5,
+        6,
+        3,
+        8,
+        10,
+        2,
+        4,
+        12,
+        13,
+        10,
+        7,
+        3
+      ]
+    },
+    {
+      "jenis": "Lainnya",
+      "shortName": "Lainnya (11 jenis)",
+      "total": 218,
+      "months": [
+        29,
+        11,
+        13,
+        15,
+        28,
+        17,
+        21,
+        22,
+        9,
+        13,
+        23,
+        17
+      ]
+    }
+  ],
+  "jenis_2026": [
+    {
+      "nama": "Kebakaran Hutan dan Lahan",
+      "jumlah": 1693,
+      "pct": 43.38,
+      "kategori": "Non-Alam",
+      "krisis": 5,
+      "meninggal": 6,
+      "hilang": 0,
+      "luka_berat": 1,
+      "luka_ringan": 0,
+      "pengungsi": 631,
+      "terdampak": 62154,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Banjir",
+      "jumlah": 700,
+      "pct": 17.93,
+      "kategori": "Alam",
+      "krisis": 140,
+      "meninggal": 30,
+      "hilang": 3,
+      "luka_berat": 8,
+      "luka_ringan": 14936,
+      "pengungsi": 76263,
+      "terdampak": 2310245,
+      "faskes_rusak": 5
+    },
+    {
+      "nama": "Angin Puting Beliung",
+      "jumlah": 514,
+      "pct": 13.17,
+      "kategori": "Alam",
+      "krisis": 48,
+      "meninggal": 2,
+      "hilang": 0,
+      "luka_berat": 1,
+      "luka_ringan": 268,
+      "pengungsi": 919,
+      "terdampak": 80397,
+      "faskes_rusak": 2
+    },
+    {
+      "nama": "Kebakaran",
+      "jumlah": 264,
+      "pct": 6.76,
+      "kategori": "Non-Alam",
+      "krisis": 41,
+      "meninggal": 39,
+      "hilang": 3,
+      "luka_berat": 11,
+      "luka_ringan": 2093,
+      "pengungsi": 4405,
+      "terdampak": 55241,
+      "faskes_rusak": 2
+    },
+    {
+      "nama": "Gempa Bumi",
+      "jumlah": 192,
+      "pct": 4.92,
+      "kategori": "Alam",
+      "krisis": 18,
+      "meninggal": 7,
+      "hilang": 0,
+      "luka_berat": 37,
+      "luka_ringan": 494,
+      "pengungsi": 16922,
+      "terdampak": 202053,
+      "faskes_rusak": 23
+    },
+    {
+      "nama": "Tanah Longsor",
+      "jumlah": 123,
+      "pct": 3.15,
+      "kategori": "Alam",
+      "krisis": 38,
+      "meninggal": 108,
+      "hilang": 32,
+      "luka_berat": 40,
+      "luka_ringan": 2958,
+      "pengungsi": 5566,
+      "terdampak": 24861,
+      "faskes_rusak": 1
+    },
+    {
+      "nama": "Kekeringan",
+      "jumlah": 116,
+      "pct": 2.97,
+      "kategori": "Alam",
+      "krisis": 0,
+      "meninggal": 0,
+      "hilang": 0,
+      "luka_berat": 0,
+      "luka_ringan": 0,
+      "pengungsi": 0,
+      "terdampak": 1589120,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Keracunan",
+      "jumlah": 83,
+      "pct": 2.13,
+      "kategori": "Non-Alam",
+      "krisis": 5,
+      "meninggal": 0,
+      "hilang": 0,
+      "luka_berat": 225,
+      "luka_ringan": 900,
+      "pengungsi": 0,
+      "terdampak": 10909,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Banjir dan Tanah Longsor",
+      "jumlah": 43,
+      "pct": 1.1,
+      "kategori": "Alam",
+      "krisis": 16,
+      "meninggal": 3,
+      "hilang": 0,
+      "luka_berat": 3,
+      "luka_ringan": 3831,
+      "pengungsi": 6767,
+      "terdampak": 230038,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Letusan Gunung Api",
+      "jumlah": 36,
+      "pct": 0.92,
+      "kategori": "Alam",
+      "krisis": 2,
+      "meninggal": 3,
+      "hilang": 0,
+      "luka_berat": 0,
+      "luka_ringan": 10,
+      "pengungsi": 650,
+      "terdampak": 736807,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Banjir Bandang",
+      "jumlah": 35,
+      "pct": 0.9,
+      "kategori": "Alam",
+      "krisis": 14,
+      "meninggal": 25,
+      "hilang": 2,
+      "luka_berat": 34,
+      "luka_ringan": 2611,
+      "pengungsi": 7281,
+      "terdampak": 74065,
+      "faskes_rusak": 2
+    },
+    {
+      "nama": "Gelombang Pasang/Badai",
+      "jumlah": 27,
+      "pct": 0.69,
+      "kategori": "Alam",
+      "krisis": 4,
+      "meninggal": 0,
+      "hilang": 1,
+      "luka_berat": 0,
+      "luka_ringan": 0,
+      "pengungsi": 666,
+      "terdampak": 23842,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Kecelakaan Transportasi Darat",
+      "jumlah": 23,
+      "pct": 0.59,
+      "kategori": "Non-Alam",
+      "krisis": 1,
+      "meninggal": 17,
+      "hilang": 0,
+      "luka_berat": 2,
+      "luka_ringan": 1,
+      "pengungsi": 0,
+      "terdampak": 404,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Kecelakaan Transportasi Laut-Udara",
+      "jumlah": 14,
+      "pct": 0.36,
+      "kategori": "Non-Alam",
+      "krisis": 5,
+      "meninggal": 92,
+      "hilang": 111,
+      "luka_berat": 7,
+      "luka_ringan": 115,
+      "pengungsi": 0,
+      "terdampak": 1370,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Konflik Sosial atau Kerusuhan Sosial",
+      "jumlah": 14,
+      "pct": 0.36,
+      "kategori": "Sosial",
+      "krisis": 2,
+      "meninggal": 0,
+      "hilang": 0,
+      "luka_berat": 5,
+      "luka_ringan": 139,
+      "pengungsi": 2911,
+      "terdampak": 3492,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Gempa Bumi dan Tsunami",
+      "jumlah": 10,
+      "pct": 0.26,
+      "kategori": "Alam",
+      "krisis": 8,
+      "meninggal": 152,
+      "hilang": 0,
+      "luka_berat": 253,
+      "luka_ringan": 1400,
+      "pengungsi": 164447,
+      "terdampak": 2378603,
+      "faskes_rusak": 2
+    },
+    {
+      "nama": "Gagal Teknologi",
+      "jumlah": 8,
+      "pct": 0.2,
+      "kategori": "Non-Alam",
+      "krisis": 4,
+      "meninggal": 8,
+      "hilang": 0,
+      "luka_berat": 41,
+      "luka_ringan": 127,
+      "pengungsi": 133,
+      "terdampak": 395,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Penyakit",
+      "jumlah": 6,
+      "pct": 0.15,
+      "kategori": "Non-Alam",
+      "krisis": 2,
+      "meninggal": 4,
+      "hilang": 0,
+      "luka_berat": 11,
+      "luka_ringan": 2719,
+      "pengungsi": 0,
+      "terdampak": 3248,
+      "faskes_rusak": 0
+    },
+    {
+      "nama": "Kecelakaan Industri",
+      "jumlah": 2,
+      "pct": 0.05,
+      "kategori": "Non-Alam",
+      "krisis": 0,
+      "meninggal": 0,
+      "hilang": 0,
+      "luka_berat": 0,
+      "luka_ringan": 0,
+      "pengungsi": 0,
+      "terdampak": 1156,
+      "faskes_rusak": 0
+    }
+  ],
+  "provinsi_2026": [
+    {
+      "code": "35",
+      "nama": "Jawa Timur",
+      "kejadian_2026": 499,
+      "krisis_2026": 2,
+      "meninggal_2026": 10,
+      "pengungsi_2026": 1763,
+      "terdampak_2026": 387669,
+      "hilang_2026": 41,
+      "luka_berat_2026": 4,
+      "luka_ringan_2026": 199,
+      "korban_2026": 2017,
+      "faskes_rusak_2026": 5
+    },
+    {
+      "code": "16",
+      "nama": "Sumatera Selatan",
+      "kejadian_2026": 436,
+      "krisis_2026": 1,
+      "meninggal_2026": 18,
+      "pengungsi_2026": 443,
+      "terdampak_2026": 110802,
+      "hilang_2026": 0,
+      "luka_berat_2026": 2,
+      "luka_ringan_2026": 27,
+      "korban_2026": 490,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "33",
+      "nama": "Jawa Tengah",
+      "kejadian_2026": 398,
+      "krisis_2026": 15,
+      "meninggal_2026": 16,
+      "pengungsi_2026": 19669,
+      "terdampak_2026": 1374509,
+      "hilang_2026": 4,
+      "luka_berat_2026": 289,
+      "luka_ringan_2026": 3801,
+      "korban_2026": 23779,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "32",
+      "nama": "Jawa Barat",
+      "kejadian_2026": 290,
+      "krisis_2026": 7,
+      "meninggal_2026": 106,
+      "pengungsi_2026": 28050,
+      "terdampak_2026": 816402,
+      "hilang_2026": 14,
+      "luka_berat_2026": 22,
+      "luka_ringan_2026": 14499,
+      "korban_2026": 42691,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "63",
+      "nama": "Kalimantan Selatan",
+      "kejadian_2026": 289,
+      "krisis_2026": 1,
+      "meninggal_2026": 82,
+      "pengungsi_2026": 0,
+      "terdampak_2026": 124467,
+      "hilang_2026": 53,
+      "luka_berat_2026": 6,
+      "luka_ringan_2026": 102,
+      "korban_2026": 243,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "73",
+      "nama": "Sulawesi Selatan",
+      "kejadian_2026": 238,
+      "krisis_2026": 3,
+      "meninggal_2026": 6,
+      "pengungsi_2026": 2047,
+      "terdampak_2026": 100796,
+      "hilang_2026": 16,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 1429,
+      "korban_2026": 3498,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "61",
+      "nama": "Kalimantan Barat",
+      "kejadian_2026": 142,
+      "krisis_2026": 1,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 568,
+      "terdampak_2026": 122814,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 568,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "11",
+      "nama": "Aceh",
+      "kejadian_2026": 128,
+      "krisis_2026": 7,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 12253,
+      "terdampak_2026": 202597,
+      "hilang_2026": 0,
+      "luka_berat_2026": 2,
+      "luka_ringan_2026": 1855,
+      "korban_2026": 14110,
+      "faskes_rusak_2026": 1
+    },
+    {
+      "code": "72",
+      "nama": "Sulawesi Tengah",
+      "kejadian_2026": 128,
+      "krisis_2026": 5,
+      "meninggal_2026": 5,
+      "pengungsi_2026": 13852,
+      "terdampak_2026": 46474,
+      "hilang_2026": 1,
+      "luka_berat_2026": 21,
+      "luka_ringan_2026": 127,
+      "korban_2026": 14006,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "64",
+      "nama": "Kalimantan Timur",
+      "kejadian_2026": 125,
+      "krisis_2026": 0,
+      "meninggal_2026": 1,
+      "pengungsi_2026": 0,
+      "terdampak_2026": 19856,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 1,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "12",
+      "nama": "Sumatera Utara",
+      "kejadian_2026": 119,
+      "krisis_2026": 2,
+      "meninggal_2026": 10,
+      "pengungsi_2026": 13153,
+      "terdampak_2026": 188137,
+      "hilang_2026": 0,
+      "luka_berat_2026": 11,
+      "luka_ringan_2026": 444,
+      "korban_2026": 13618,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "62",
+      "nama": "Kalimantan Tengah",
+      "kejadian_2026": 110,
+      "krisis_2026": 2,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 44,
+      "terdampak_2026": 21300,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 44,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "52",
+      "nama": "Nusa Tenggara Barat",
+      "kejadian_2026": 105,
+      "krisis_2026": 2,
+      "meninggal_2026": 1,
+      "pengungsi_2026": 769,
+      "terdampak_2026": 145182,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 1,
+      "korban_2026": 771,
+      "faskes_rusak_2026": 2
+    },
+    {
+      "code": "14",
+      "nama": "Riau",
+      "kejadian_2026": 100,
+      "krisis_2026": 1,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 1615,
+      "terdampak_2026": 102751,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 2440,
+      "korban_2026": 4055,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "13",
+      "nama": "Sumatera Barat",
+      "kejadian_2026": 77,
+      "krisis_2026": 5,
+      "meninggal_2026": 4,
+      "pengungsi_2026": 3243,
+      "terdampak_2026": 100162,
+      "hilang_2026": 1,
+      "luka_berat_2026": 12,
+      "luka_ringan_2026": 1391,
+      "korban_2026": 4651,
+      "faskes_rusak_2026": 1
+    },
+    {
+      "code": "71",
+      "nama": "Sulawesi Utara",
+      "kejadian_2026": 68,
+      "krisis_2026": 8,
+      "meninggal_2026": 18,
+      "pengungsi_2026": 2397,
+      "terdampak_2026": 10720,
+      "hilang_2026": 0,
+      "luka_berat_2026": 28,
+      "luka_ringan_2026": 1177,
+      "korban_2026": 3620,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "53",
+      "nama": "Nusa Tenggara Timur",
+      "kejadian_2026": 66,
+      "krisis_2026": 8,
+      "meninggal_2026": 152,
+      "pengungsi_2026": 165965,
+      "terdampak_2026": 2728915,
+      "hilang_2026": 3,
+      "luka_berat_2026": 253,
+      "luka_ringan_2026": 1401,
+      "korban_2026": 167774,
+      "faskes_rusak_2026": 25
+    },
+    {
+      "code": "18",
+      "nama": "Lampung",
+      "kejadian_2026": 55,
+      "krisis_2026": 2,
+      "meninggal_2026": 1,
+      "pengungsi_2026": 0,
+      "terdampak_2026": 691605,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 1,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "82",
+      "nama": "Maluku Utara",
+      "kejadian_2026": 55,
+      "krisis_2026": 5,
+      "meninggal_2026": 5,
+      "pengungsi_2026": 2930,
+      "terdampak_2026": 22392,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 431,
+      "korban_2026": 3366,
+      "faskes_rusak_2026": 1
+    },
+    {
+      "code": "36",
+      "nama": "Banten",
+      "kejadian_2026": 52,
+      "krisis_2026": 2,
+      "meninggal_2026": 30,
+      "pengungsi_2026": 11597,
+      "terdampak_2026": 201418,
+      "hilang_2026": 3,
+      "luka_berat_2026": 4,
+      "luka_ringan_2026": 1825,
+      "korban_2026": 13459,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "81",
+      "nama": "Maluku",
+      "kejadian_2026": 48,
+      "krisis_2026": 1,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 10,
+      "terdampak_2026": 2382,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 10,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "65",
+      "nama": "Kalimantan Utara",
+      "kejadian_2026": 41,
+      "krisis_2026": 2,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 200,
+      "terdampak_2026": 67324,
+      "hilang_2026": 11,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 211,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "19",
+      "nama": "Kepulauan Bangka Belitung",
+      "kejadian_2026": 36,
+      "krisis_2026": 1,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 500,
+      "terdampak_2026": 1210,
+      "hilang_2026": 4,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 504,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "31",
+      "nama": "DKI Jakarta",
+      "kejadian_2026": 35,
+      "krisis_2026": 0,
+      "meninggal_2026": 1,
+      "pengungsi_2026": 2083,
+      "terdampak_2026": 19032,
+      "hilang_2026": 0,
+      "luka_berat_2026": 2,
+      "luka_ringan_2026": 31,
+      "korban_2026": 2117,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "74",
+      "nama": "Sulawesi Tenggara",
+      "kejadian_2026": 32,
+      "krisis_2026": 2,
+      "meninggal_2026": 2,
+      "pengungsi_2026": 716,
+      "terdampak_2026": 28341,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 718,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "51",
+      "nama": "Bali",
+      "kejadian_2026": 31,
+      "krisis_2026": 0,
+      "meninggal_2026": 7,
+      "pengungsi_2026": 89,
+      "terdampak_2026": 9901,
+      "hilang_2026": 1,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 2,
+      "korban_2026": 99,
+      "faskes_rusak_2026": 2
+    },
+    {
+      "code": "17",
+      "nama": "Bengkulu",
+      "kejadian_2026": 24,
+      "krisis_2026": 0,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 6,
+      "terdampak_2026": 35312,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 6,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "91",
+      "nama": "Papua",
+      "kejadian_2026": 24,
+      "krisis_2026": 0,
+      "meninggal_2026": 8,
+      "pengungsi_2026": 201,
+      "terdampak_2026": 4390,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 558,
+      "korban_2026": 767,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "76",
+      "nama": "Sulawesi Barat",
+      "kejadian_2026": 24,
+      "krisis_2026": 1,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 94,
+      "terdampak_2026": 1607,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 54,
+      "korban_2026": 148,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "15",
+      "nama": "Jambi",
+      "kejadian_2026": 23,
+      "krisis_2026": 0,
+      "meninggal_2026": 2,
+      "pengungsi_2026": 4,
+      "terdampak_2026": 28240,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 1,
+      "korban_2026": 7,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "34",
+      "nama": "Yogyakarta",
+      "kejadian_2026": 19,
+      "krisis_2026": 0,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 113,
+      "terdampak_2026": 2387,
+      "hilang_2026": 0,
+      "luka_berat_2026": 16,
+      "luka_ringan_2026": 39,
+      "korban_2026": 168,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "96",
+      "nama": "Papua Barat Daya",
+      "kejadian_2026": 18,
+      "krisis_2026": 1,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 0,
+      "terdampak_2026": 4190,
+      "hilang_2026": 0,
+      "luka_berat_2026": 2,
+      "luka_ringan_2026": 55,
+      "korban_2026": 57,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "21",
+      "nama": "Kepulauan Riau",
+      "kejadian_2026": 17,
+      "krisis_2026": 2,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 0,
+      "terdampak_2026": 359,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 0,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "92",
+      "nama": "Papua Barat",
+      "kejadian_2026": 13,
+      "krisis_2026": 1,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 30,
+      "terdampak_2026": 623,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 30,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "75",
+      "nama": "Gorontalo",
+      "kejadian_2026": 11,
+      "krisis_2026": 1,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 246,
+      "terdampak_2026": 50802,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 570,
+      "korban_2026": 816,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "95",
+      "nama": "Papua Pegunungan",
+      "kejadian_2026": 11,
+      "krisis_2026": 2,
+      "meninggal_2026": 11,
+      "pengungsi_2026": 2902,
+      "terdampak_2026": 9362,
+      "hilang_2026": 0,
+      "luka_berat_2026": 5,
+      "luka_ringan_2026": 143,
+      "korban_2026": 3061,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "94",
+      "nama": "Papua Tengah",
+      "kejadian_2026": 9,
+      "krisis_2026": 1,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 0,
+      "terdampak_2026": 3680,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 0,
+      "faskes_rusak_2026": 0
+    },
+    {
+      "code": "93",
+      "nama": "Papua Selatan",
+      "kejadian_2026": 7,
+      "krisis_2026": 1,
+      "meninggal_2026": 0,
+      "pengungsi_2026": 9,
+      "terdampak_2026": 290,
+      "hilang_2026": 0,
+      "luka_berat_2026": 0,
+      "luka_ringan_2026": 0,
+      "korban_2026": 9,
+      "faskes_rusak_2026": 0
+    }
+  ]
+}
