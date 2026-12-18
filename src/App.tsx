@@ -72,11 +72,11 @@ const NAV_ITEMS: NavItem[] = [
   {
     id: 'viz-area-chart',
     num: '02',
-    short: 'Area → Line/Heatmap',
-    label: 'Stacked Area (Bulanan per Jenis)',
-    before: 'Stacked Area 7 warna pelangi monotone + baseline bergeser',
-    after: 'Multi-Line Fokus linear + Heatmap 9×12 (Fig. 13)',
-    refs: 'Sec 1.2.1, 3.1–3.2, 3.12, 4.7, 5.2 · Hal. 5, 10–11, 20, 26, 28',
+    short: 'Stacked Area Chart',
+    label: 'Stacked Area Chart (Bulanan per Jenis)',
+    before: 'Stacked Area 7 warna monotone + Karhutla di dasar menggoyang 6 lapis atas',
+    after: 'Stacked Area WHO Fig. 3 (5 kategori linear + palet & legenda Fig. 3)',
+    refs: 'Sec 3.2 · Fig. 3, 4.1–4.7, 5.2, 6 · Hal. 11, 20, 24–29, 33',
     icon: Layers,
   },
   {
